@@ -3,8 +3,8 @@ export function injectHeader() {
     <header>
       <nav>
         <a href="/">Home</a>
-        <a href="/experience.html">Experience</a>
         <a href="/blog.html">Blog</a>
+        <a href="/resource.html">Resource</a>
       </nav>
     </header>
   `);
@@ -13,7 +13,7 @@ export function injectHeader() {
 export function injectFooter() {
   document.body.insertAdjacentHTML('beforeend', `
     <footer>
-      <p>© Copyright Seungmin Cho | Last updated: June 2025</p>
+      <p>© Copyright Seungmin Cho | Last updated: July 2026</p>
     </footer>
   `);
 }

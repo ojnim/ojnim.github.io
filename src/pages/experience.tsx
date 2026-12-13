@@ -4,7 +4,7 @@ import { createRoot } from "react-dom/client";
 import ExperienceGraph from "../components/ExperienceGraph"; // adjust if located elsewhere
 
 // Find the element with class 'page'
-const container = document.querySelector(".page");
+const container = document.querySelector(".graph");
 
 if (container) {
   const root = createRoot(container);
