@@ -1,6 +1,16 @@
 import { defineConfig } from 'vite'
 import react from "@vitejs/plugin-react";
+import fs from 'fs'
 import path from 'path'
+
+const srcDir = path.resolve(__dirname, 'src')
+
+// Build every .html file directly inside src/, so no page is missed or listed by mistake
+const pages = Object.fromEntries(
+  fs.readdirSync(srcDir)
+    .filter((file) => file.endsWith('.html'))
+    .map((file) => [path.parse(file).name, path.join(srcDir, file)])
+)
 
 export default defineConfig({
   base: '/', // Important for GitHub Pages!
@@ -13,11 +23,7 @@ export default defineConfig({
     minify: 'esbuild', // Use esbuild for minification (default)
     assetsDir: 'assets',
     rollupOptions: {
-      input: {
-        main: path.resolve(__dirname, 'src/index.html'),
-        experience: path.resolve(__dirname, 'src/experience.html'),
-        blog: path.resolve(__dirname, 'src/blog.html'),
-      },
+      input: pages,
       output: {
         assetFileNames: 'assets/[name]-[hash][extname]' // Hashing for cache busting
       }
@@ -25,10 +31,7 @@ export default defineConfig({
   },
   resolve: {
     alias: {
-      '@': path.resolve(__dirname, 'src'), // Optional alias for cleaner imports
+      '@': srcDir, // Optional alias for cleaner imports
     }
-  },
-  define: {
-    'process.env.NODE_ENV': '"production"' // Inject environment variables
   }
 })

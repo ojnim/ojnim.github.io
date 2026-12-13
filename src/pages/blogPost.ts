@@ -1,4 +1,8 @@
 import { marked } from 'marked';
+import { injectFooter, injectHeader } from '../shared/layout';
+
+injectHeader();
+injectFooter();
 
 const modules = import.meta.glob('/blogPosts/*.md', {
   query: '?raw',

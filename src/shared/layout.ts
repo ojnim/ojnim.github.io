@@ -13,7 +13,7 @@ export function injectHeader() {
 export function injectFooter() {
   document.body.insertAdjacentHTML('beforeend', `
     <footer>
-      <p>© Copyright Seungmin Cho | Last updated: July 2026</p>
+      <p>© Copyright Seungmin Cho | Last updated: December 2026</p>
     </footer>
   `);
 }

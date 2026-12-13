@@ -7,31 +7,30 @@
         <link rel="stylesheet" href="/shared/style.css">
     </head>
     <body>
-        <div class = "main">
-            <div class = "left_sidebar">
-            </div>
-            <div class = "right_sidebar">
-                <div>
+        <div class="main filter-layout">
+            <nav class="left_sidebar filter-sidebar" aria-label="Filter resources by category"></nav>
+            <div class="right_sidebar resource-content" aria-live="polite">
+                <p class="resource-intro">
+                    These are the list of resources I used to learn outside of my degree. I really appreciate the creators and contributors of these resources.
+                </p>
+                <section class="resource-category" data-category="programming">
                     <h2>Programming Related</h2>
                     <ul>
-                        <li> 
-                            <a href="https://missing.csail.mit.edu/">Missing Semester</a> 
+                        <li>
+                            <a href="https://missing.csail.mit.edu/">Missing Semester</a>
                             : especially about shell, command-line environment, and git
                         </li>
                     </ul>
-
-                </div>
-                <div>
+                </section>
+                <section class="resource-category" data-category="cognitive-science">
                     <h2>Cognitive Science Related</h2>
                     <ul>
-                        <li> <a href="https://www.youtube.com/watch?v=yA65FuSpOMs&list=PLyGKBDfnk-iDVpUGSR_GlDmQrZOS0Lk6k">fMRI Bootcamp</a> </li>
-                        <li> <a href="https://youtube.com/playlist?list=PLn0OLiymPak0t1moK3sn4Sl1seXlEOPHT&si=XDeroaRehF1Qkkt_">Mike x Cohen Analyzing Neural Time Series</a> </li>
-                        <li> <a href="https://andysbrainbook.readthedocs.io/en/latest/">Andy's Brain Book</a> </li>
-                    
+                        <li><a href="https://www.youtube.com/watch?v=yA65FuSpOMs&list=PLyGKBDfnk-iDVpUGSR_GlDmQrZOS0Lk6k">fMRI Bootcamp</a></li>
+                        <li><a href="https://youtube.com/playlist?list=PLn0OLiymPak0t1moK3sn4Sl1seXlEOPHT&si=XDeroaRehF1Qkkt_">Mike x Cohen Analyzing Neural Time Series</a></li>
+                        <li><a href="https://andysbrainbook.readthedocs.io/en/latest/">Andy's Brain Book</a></li>
+                        <li><a href="https://www.youtube.com/@neuralbasesoflanguagewithl6082">Liina's Neural Basis of Language</a></li>
                     </ul>
-
-                </div>
-                
+                </section>
             </div>
         </div>
         <script type="module" src="/pages/resource.ts"></script>
