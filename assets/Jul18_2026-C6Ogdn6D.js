@@ -1,4 +1,6 @@
-const n=`---
+const n=`
+# Brain ?
+different layers/ tab to show neuro brain region`,e=`---
 title: GlobalProtect for Ubuntu 26.04 version 
 date: 2026-07-18
 tags: [development]
@@ -31,5 +33,5 @@ globalprotect disconnect
 
 #check status
 globalprotect show --status
-\`\`\``;export{n as _};
-//# sourceMappingURL=Jul18_2026-yskFMPuC.js.map
+\`\`\``;export{e as _,n as a};
+//# sourceMappingURL=Jul18_2026-C6Ogdn6D.js.map
